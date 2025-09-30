@@ -3,13 +3,13 @@ name: Update Classes
 on:
   schedule:
     - cron: "0 */12 * * *" # every 12 hours
-  workflow_dispatch:
+  workflow_dispatch: null
   repository_dispatch: #webhook trigger
     types: [update_class]
 
 jobs:
   classUpdate:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
